@@ -17175,3 +17175,5 @@ fn test_batch_enroll_rejects_when_one_course_at_capacity() {
     course_ids.push_back(full_course_id);
     client.batch_enroll(&second_student, &course_ids);
 }
+
+mod issues_378_381;
